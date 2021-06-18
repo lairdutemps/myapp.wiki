@@ -1,1 +1,1 @@
-this is footer page
+this is public footer page
